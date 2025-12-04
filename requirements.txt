@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+accelerate
+optimum
+sentence-transformers
+faiss-cpu
+streamlit
+python-dotenv

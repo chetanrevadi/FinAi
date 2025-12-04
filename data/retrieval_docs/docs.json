@@ -1,0 +1,222 @@
+[
+  {
+    "id": "doc_1_chunk_1_chunk_1",
+    "text": "A stock is a security that represents ownership in a corporation. When you purchase a stock, you become a shareholder and own a portion of that company. Stocks are traded on stock exchanges and their prices fluctuate based on supply and demand.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Stock",
+      "original_id": "doc_1_chunk_1",
+      "chunk_index": 1,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_2_chunk_2_chunk_2",
+    "text": "A bond is a fixed-income instrument that represents a loan made by an investor to a borrower, typically corporate or governmental. Bonds pay periodic interest and return the principal at maturity. They are considered less risky than stocks.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Bond",
+      "original_id": "doc_2_chunk_2",
+      "chunk_index": 2,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_3_chunk_3_chunk_3",
+    "text": "Diversification is an investment strategy that spreads investments across different assets, sectors, or geographic regions to reduce risk. The principle is that a portfolio of different investments will, on average, yield higher returns and pose lower risk than any individual investment.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Diversification",
+      "original_id": "doc_3_chunk_3",
+      "chunk_index": 3,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_4_chunk_4_chunk_4",
+    "text": "Compound interest is interest calculated on the initial principal and also on the accumulated interest of previous periods. It allows investments to grow exponentially over time, as interest is earned on both the original amount and the interest already earned.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Compound Interest",
+      "original_id": "doc_4_chunk_4",
+      "chunk_index": 4,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_5_chunk_5_chunk_5",
+    "text": "A mutual fund is a professionally managed investment fund that pools money from many investors to purchase securities. Mutual funds provide diversification and professional management, making them popular among individual investors.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Mutual Fund",
+      "original_id": "doc_5_chunk_5",
+      "chunk_index": 5,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_6_chunk_6_chunk_6",
+    "text": "An ETF (Exchange-Traded Fund) is a type of investment fund that holds assets such as stocks, commodities, or bonds and trades on stock exchanges. ETFs combine features of mutual funds and individual stocks, offering diversification with the flexibility of stock trading.",
+    "meta": {
+      "source": "investopedia",
+      "term": "ETF",
+      "original_id": "doc_6_chunk_6",
+      "chunk_index": 6,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_7_chunk_7_chunk_7",
+    "text": "Market capitalization, or market cap, is the total dollar market value of a company's outstanding shares. It is calculated by multiplying the current market price of one share by the total number of outstanding shares. Companies are often categorized as large-cap, mid-cap, or small-cap.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Market Capitalization",
+      "original_id": "doc_7_chunk_7",
+      "chunk_index": 7,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_8_chunk_8_chunk_8",
+    "text": "A 401(k) is a retirement savings plan sponsored by an employer. It allows workers to save and invest a portion of their paycheck before taxes are taken out. Many employers offer matching contributions, and the funds grow tax-deferred until withdrawal.",
+    "meta": {
+      "source": "investopedia",
+      "term": "401(k)",
+      "original_id": "doc_8_chunk_8",
+      "chunk_index": 8,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_9_chunk_9_chunk_9",
+    "text": "An IRA (Individual Retirement Account) is a tax-advantaged investment account designed to help individuals save for retirement. There are two main types: Traditional IRA (tax-deductible contributions, taxed on withdrawal) and Roth IRA (after-tax contributions, tax-free withdrawal).",
+    "meta": {
+      "source": "investopedia",
+      "term": "IRA",
+      "original_id": "doc_9_chunk_9",
+      "chunk_index": 9,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_10_chunk_10_chunk_10",
+    "text": "Dividend yield is a financial ratio that shows how much a company pays out in dividends each year relative to its stock price. It is calculated by dividing annual dividends per share by the price per share. Higher dividend yields can indicate value but may also signal financial distress.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Dividend Yield",
+      "original_id": "doc_10_chunk_10",
+      "chunk_index": 10,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_11_chunk_11_chunk_11",
+    "text": "P/E ratio (Price-to-Earnings ratio) is a valuation metric calculated by dividing a company's current stock price by its earnings per share. It helps investors determine if a stock is overvalued or undervalued compared to its earnings. Lower P/E ratios may indicate better value.",
+    "meta": {
+      "source": "investopedia",
+      "term": "P/E Ratio",
+      "original_id": "doc_11_chunk_11",
+      "chunk_index": 11,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_12_chunk_12_chunk_12",
+    "text": "Asset allocation is an investment strategy that aims to balance risk and reward by dividing investments among different asset categories, such as stocks, bonds, and cash. The allocation depends on individual goals, risk tolerance, and investment time horizon.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Asset Allocation",
+      "original_id": "doc_12_chunk_12",
+      "chunk_index": 12,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_13_chunk_13_chunk_13",
+    "text": "A bull market is a financial market characterized by rising prices and investor optimism. It typically occurs when the economy is strong, unemployment is low, and corporate profits are rising. Bull markets can last for months or years.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Bull Market",
+      "original_id": "doc_13_chunk_13",
+      "chunk_index": 13,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_14_chunk_14_chunk_14",
+    "text": "A bear market is a financial market characterized by falling prices and widespread pessimism. It is typically defined as a decline of 20% or more from recent highs. Bear markets can be caused by economic recessions, geopolitical events, or market bubbles bursting.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Bear Market",
+      "original_id": "doc_14_chunk_14",
+      "chunk_index": 14,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_15_chunk_15_chunk_15",
+    "text": "Liquidity refers to how quickly and easily an asset can be converted into cash without significantly affecting its price. Cash is the most liquid asset, while real estate and collectibles are less liquid. High liquidity allows investors to access their money quickly.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Liquidity",
+      "original_id": "doc_15_chunk_15",
+      "chunk_index": 15,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_16_chunk_16_chunk_16",
+    "text": "A 10-K is an annual report required by the SEC that provides a comprehensive overview of a company's business and financial condition. It includes audited financial statements, management discussion, risk factors, and other detailed information about the company's operations.",
+    "meta": {
+      "source": "SEC",
+      "term": "10-K",
+      "original_id": "doc_16_chunk_16",
+      "chunk_index": 16,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_17_chunk_17_chunk_17",
+    "text": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It is a measure of a company's operating performance and profitability. EBITDA is often used to compare companies within the same industry and assess their ability to generate cash flow.",
+    "meta": {
+      "source": "investopedia",
+      "term": "EBITDA",
+      "original_id": "doc_17_chunk_17",
+      "chunk_index": 17,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_18_chunk_18_chunk_18",
+    "text": "Risk management is the process of identifying, assessing, and controlling threats to an organization's capital and earnings. In finance, it involves strategies to minimize potential losses from investments, such as diversification, hedging, and setting stop-loss orders.",
+    "meta": {
+      "source": "CFA",
+      "term": "Risk Management",
+      "original_id": "doc_18_chunk_18",
+      "chunk_index": 18,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_19_chunk_19_chunk_19",
+    "text": "A portfolio is a collection of financial investments like stocks, bonds, commodities, cash, and cash equivalents. Portfolios are held by individuals or managed by financial professionals. The goal is to achieve a balance between risk and return that matches the investor's objectives.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Portfolio",
+      "original_id": "doc_19_chunk_19",
+      "chunk_index": 19,
+      "total_chunks": 1
+    }
+  },
+  {
+    "id": "doc_20_chunk_20_chunk_20",
+    "text": "Inflation is the rate at which the general level of prices for goods and services rises, eroding purchasing power. Central banks attempt to limit inflation through monetary policy. Moderate inflation is normal, but high inflation can harm economic growth and reduce the value of savings.",
+    "meta": {
+      "source": "investopedia",
+      "term": "Inflation",
+      "original_id": "doc_20_chunk_20",
+      "chunk_index": 20,
+      "total_chunks": 1
+    }
+  }
+]

@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (large - exclude from git)
+models/lora/
+models/offload/
+models/*.index
+models/*.dat
+models/faiss.index
+models/faiss_meta.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+
+# Data files (large)
+data/raw/
+*.arrow
+*.parquet
+
+# HuggingFace cache
+.cache/
+*.cache
+huggingface/
+
+# Large binary files
+*.zip
+*.tar.gz
+*.tar
+*.rar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Checkpoints
+checkpoints/
+*.ckpt
+
